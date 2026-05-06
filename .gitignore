@@ -1,0 +1,37 @@
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+.vscode/
+
+# Compiled object files
+*.o
+*.obj
+*.out
+
+# Executables
+encrypt_decrypt
+cryption
+main
+*.exe
+*.a
+*.so
+*.dylib
+
+# Build artifacts
+*.d
+*.gch
+
+# IDE and editor files
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
+
+# CMake
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile.old
